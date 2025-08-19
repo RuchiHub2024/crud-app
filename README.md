@@ -1,3 +1,10 @@
+Employee Management Dashboard
+1.Add ,edit,delete,search employees
+2.Role-based(admin/user)
+3.Data persistence( Firebase/JSON-server)
+4.Material Table with pagination,sorting,filter
+
+
 # CrudApp
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.5.
