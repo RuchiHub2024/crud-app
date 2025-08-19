@@ -1,0 +1,23 @@
+<h2>User Management</h2>
+
+<!-- Table -->
+<div>
+    <input [(ngModel)]="newUser.name" placeholder="Name" />
+    <input [(ngModel)]="newUser.email" placeholder="Email" />
+    <button (click)="addUser()">Add User</button>
+  </div>
+<table border="1" style="margin-top: 20px">
+  <thead>
+    <tr>
+      <th>ID</th><th>Name</th><th>Email</th><th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users">
+      <td>{{ user.id }}</td>
+      <td>{{ user.name }}</td>
+      <td>{{ user.email }}</td>
+    
+    </tr>
+  </tbody>
+</table>
